@@ -1,0 +1,19 @@
+{
+  "project_id": "datathon-drishti-2026",
+  "name": "drishti",
+  "client": {
+    "source": "frontend/out",
+    "scripts": {
+      "build": "cd frontend && npm run build && npm run export"
+    }
+  },
+  "appsail": [
+    {
+      "name": "backend",
+      "source": "backend",
+      "type": "python",
+      "memory": 1024,
+      "command": "uvicorn app.main:app --host 0.0.0.0 --port 8000"
+    }
+  ]
+}
